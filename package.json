@@ -1,0 +1,24 @@
+{
+  "name": "tree-sitter-go-types",
+  "version": "0.1.0",
+  "description": "Generate Go constants from tree-sitter node-types.json",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tinovyatkin/tree-sitter-go-types.git"
+  },
+  "author": "Konstantin Vyatkin",
+  "bin": {
+    "tree-sitter-go-types": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "keywords": [
+    "tree-sitter",
+    "go",
+    "codegen",
+    "node-types"
+  ]
+}
